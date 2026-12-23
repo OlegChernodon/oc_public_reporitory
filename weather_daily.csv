@@ -461,10 +461,11 @@ date,avg_temp,min_temp,max_temp,humidity,avg_wind,max_wind,wind_direction_deg,wi
 2026-12-19,2.8,2.4,3.1,97.8,6.4,10.8,146.4,SE,1.5,cloudy| fog| lightrain| rain,rain,actual
 2026-12-20,3.3,2.9,3.9,98.0,3.9,6.8,159.1,S,0.0,cloudy,no rain,actual
 2026-12-21,4.6,3.1,6.5,97.9,6.5,11.8,170.8,S,0.6,cloudy| fog| lightrain,rain,actual
-2026-12-22,5.2,4.7,6.1,99.4,2.4,6.2,137.6,SE,0.4,cloudy| fog| lightrain,rain,forecast
-2026-12-23,4.2,3.7,4.7,99.5,2.6,6.3,175.6,S,8.0,cloudy| lightrain| rain,rain,forecast
-2026-12-24,3.0,2.3,3.9,98.0,3.1,5.7,199.7,S,0.6,cloudy| fog| partlycloudy_night,rain,forecast
-2026-12-25,4.5,4.0,5.0,90.4,1.0,0.0,165.9,S,0.0,,no rain,forecast
-2026-12-26,5.6,4.7,6.6,91.4,2.0,0.0,204.0,SW,0.0,,no rain,forecast
-2026-12-27,5.8,4.9,6.7,90.0,2.2,0.0,222.1,SW,0.0,,no rain,forecast
-2026-12-28,5.8,5.0,6.4,90.1,2.3,0.0,247.9,W,0.0,,no rain,forecast
+2026-12-22,5.2,4.7,6.1,99.4,2.4,6.2,137.6,SE,0.4,cloudy| fog| lightrain,rain,actual
+2026-12-23,4.6,4.2,4.9,99.4,2.9,6.3,186.7,S,5.7,cloudy| fog| lightrain| rain,rain,forecast
+2026-12-24,2.6,1.8,3.6,94.4,3.8,7.6,168.8,S,0.0,cloudy| partlycloudy_night,no rain,forecast
+2026-12-25,2.6,2.3,4.0,98.4,1.6,3.8,165.1,S,0.0,cloudy,no rain,forecast
+2026-12-26,5.1,4.3,5.7,90.0,1.9,0.0,202.5,S,0.0,,no rain,forecast
+2026-12-27,5.6,5.1,6.0,91.0,2.3,0.0,207.9,SW,0.0,,no rain,forecast
+2026-12-28,5.6,5.1,6.2,91.2,2.4,0.0,230.3,SW,0.0,,no rain,forecast
+2026-12-29,5.3,4.8,5.9,87.1,2.3,0.0,249.3,W,0.0,,no rain,forecast
